@@ -38,12 +38,6 @@ The stadium is built in code from a few numbers instead of being loaded as a mod
 - **Details.** The build adds a glass hospitality band between the tiers, a white upper fascia, red padded walls and LED advertising boards, a steel roof frame with two long trusses, floodlights, goals with nets, corner light masts, and an outer facade.
 - **Lettering.** The words *MATCHDAY* and *ARENA* are spelled out in white seats on the side stands, sampled from text drawn on a hidden canvas.
 
-## 4. Drawing 43,924 seats quickly
-
-- **Instancing.** Each block is one instanced mesh, so the whole crowd of seats costs 64 draw calls. Blocks off screen are skipped automatically.
-- **Far and near detail.** Distant seats use a 10-triangle shape that keeps only the faces you can actually see. The block you zoom into switches to rounded seats with legs, which look identical from far away and much better up close.
-- **Colour per seat.** Seat colours are per-instance, so highlighting a stand, a block or a single seat only rewrites a small colour buffer.
-
 ## 5. Making it look real
 
 - **Sky lighting.** A physical sky model gives both the background and image-based lighting, so the plastic seats, glass and steel pick up the sky colour.
