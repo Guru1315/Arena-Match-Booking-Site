@@ -1,9 +1,3 @@
-# How it works
-
-This page explains what happens inside the site, from page load to a confirmed ticket, in plain language and short pseudocode. Try it live at **https://arena-match-booking.vercel.app**.
-
----
-
 ## The pieces
 
 ```
