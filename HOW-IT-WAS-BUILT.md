@@ -34,7 +34,7 @@ The stadium is built in code from a few numbers instead of being loaded as a mod
 - **Bowl shape.** The edge of the stands follows a *superellipse*, a rounded rectangle that hugs a 105 × 68 m pitch with about ten metres of run-off. Every row is the same shape offset further out.
 - **Two tiers.** The lower tier has 22 rows and the steeper upper tier has 26. Each row is a stepped tread and riser swept around the bowl, with lighter concrete on the aisles.
 - **Stands and blocks.** The bowl is split into four stands (north, east, south, west). Each stand has 8 blocks per tier, 64 blocks in total, with equal-length blocks so the aisles line up.
-- **Seats.** Seats are placed every 52 cm along each row and turned to face the pitch, for **43,924 seats** in total. Each one stores its stand, tier, block, row, number, price and whether it is taken. Occupancy is generated in realistic clusters of 2–5 seats.
+- **Seats.** Seats are placed every 52 cm along each row and turned to face the pitch. Each one stores its stand, tier, block, row, number, price and whether it is taken. Occupancy is generated in realistic clusters of 2–5 seats.
 - **Details.** The build adds a glass hospitality band between the tiers, a white upper fascia, red padded walls and LED advertising boards, a steel roof frame with two long trusses, floodlights, goals with nets, corner light masts, and an outer facade.
 - **Lettering.** The words *MATCHDAY* and *ARENA* are spelled out in white seats on the side stands, sampled from text drawn on a hidden canvas.
 
